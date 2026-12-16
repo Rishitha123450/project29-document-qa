@@ -3,12 +3,24 @@ CMP020L016 · Milestone 03 · A00106608
 
 Passage finds short answers in English documents using DistilBERT fine-tuned on SQuAD 2.0. The Flask app highlights the selected words or reports that it found no answer.
 
-**Verification status** — Six local unit tests passed with controlled inputs. Model weights are excluded from Git. A fresh training run and laptop verification are still needed to measure prediction agreement and CPU latency.
+**Verification status** — Six local unit tests passed with controlled inputs. Model weights are excluded from Git. The fresh T4 run selected epoch 2 (tuning F1 48.02). On the 13,149 held-out validation questions, F1 was 48.74 and exact match was 44.13. Official dev remains reserved.
+
+| Application test | Observed result |
+| --- | --- |
+| Colab vs Flask | All six answers and confidence scores agreed to three decimals |
+| Unseen examples | 5/6 exact decisions. The model missed Lina and correctly abstained on both missing facts |
+| Empty document | HTTP 400 and a message prompting the user to complete both fields |
+| Laptop CPU | Intel Core i9-14900HX, one thread, one warm-up, first timed prediction 24.86 ms, median of ten 25.70 ms |
+
+[Measured results](results.json) · [Colab predictions](reference.json) · [Tested versions](versions.txt) · [Empty input](invalid.png)
+
+![The ferry example returns Pier Seven](result.png)
+
 
 ![Example document and question in the Flask interface](input.png)
 
 ## 1. Train in Colab
-Open Train_and_export.ipynb in a new Colab GPU runtime, select T4 or better and run all. Allow the final download. The supplied historical notebooks have no embedded checkpoint. This version fits configuration B for two epochs, selects by tuning F1, evaluates on separate articles and computes CPU references in memory. The notebook downloads bundle.zip. Save it beside app.py, without unzipping it. Keep a copy outside temporary Colab storage.
+If you have the verified bundle.zip from this run, skip to step 2. Otherwise open Train_and_export.ipynb in a new Colab GPU runtime, select T4 or better and run all. Allow the final download. The supplied historical notebooks have no embedded checkpoint. This version fits configuration B for two epochs, selects by tuning F1, evaluates on separate articles and computes CPU references in memory. The notebook downloads bundle.zip. Save it beside app.py, without unzipping it. Keep a copy outside temporary Colab storage.
 
 ## 2. Run from this folder in Windows PowerShell
 Use 64-bit Python 3.12. Start with no old bundle folder. Internet is needed for installation. No separate activation is needed.

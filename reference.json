@@ -1,0 +1,44 @@
+[
+  {
+    "document": "At Brindle Quay, the night ferry leaves from Pier Seven.",
+    "question": "Where does the night ferry leave from?",
+    "answer": "Pier Seven",
+    "confidence": 0.9636737627427631,
+    "margin": -3.515517234802246
+  },
+  {
+    "document": "The Mossgate study room closes at 18:45 on Fridays.",
+    "question": "When does the study room close on Fridays?",
+    "answer": "18:45",
+    "confidence": 0.6821592975249031,
+    "margin": -1.0010175704956055
+  },
+  {
+    "document": "Lina signed the Kestrel survey log. The wind was calm.",
+    "question": "Who signed the survey log?",
+    "answer": "",
+    "confidence": 0.5105079435509534,
+    "margin": -0.1952667236328125
+  },
+  {
+    "document": "The Amber Finch workshop moved to Hall C on Monday.",
+    "question": "How much does the workshop cost?",
+    "answer": "",
+    "confidence": 0.8568644725754708,
+    "margin": 1.5521831512451172
+  },
+  {
+    "document": "The Fernwick prize went to Noor. Ada presented the award.",
+    "question": "Who won the Fernwick prize?",
+    "answer": "Noor",
+    "confidence": 0.720830239934151,
+    "margin": -1.1858882904052734
+  },
+  {
+    "document": "A blue tram serves the Wrenhill campus every morning.",
+    "question": "How many passengers fit on the tram?",
+    "answer": "",
+    "confidence": 0.7952883572303627,
+    "margin": 1.119797706604004
+  }
+]
