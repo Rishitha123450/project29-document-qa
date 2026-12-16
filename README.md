@@ -6,13 +6,13 @@ Passage highlights a short answer in an English document or reports that it coul
 
 ## Milestone 03 submission
 
-[**Open the complete submission and report**](https://github.com/Rishitha123450/project29-document-qa/releases/tag/v1.0.0)
+[**Open the complete submission and report**](https://github.com/Rishitha123450/project29-document-qa/releases/tag/v1.0.1)
 
 | File under Assets | Contents |
 | --- | --- |
-| [A00106608_Final_Portfolio.zip](https://github.com/Rishitha123450/project29-document-qa/releases/download/v1.0.0/A00106608_Final_Portfolio.zip) | Self-contained project with trained weights, executed notebook, source, tests, experiments and demo |
-| [A00106608_Final_Report.pdf](https://github.com/Rishitha123450/project29-document-qa/releases/download/v1.0.0/A00106608_Final_Report.pdf) | Five-page application and evaluation report |
-| [A00106608_Report_Source.zip](https://github.com/Rishitha123450/project29-document-qa/releases/download/v1.0.0/A00106608_Report_Source.zip) | Editable LaTeX report, original figures, bibliography and build auditor |
+| [A00106608_Final_Portfolio.zip](https://github.com/Rishitha123450/project29-document-qa/releases/download/v1.0.1/A00106608_Final_Portfolio.zip) | Self-contained project with trained weights, executed notebook, source, tests, experiments and demo |
+| [A00106608_Final_Report.pdf](https://github.com/Rishitha123450/project29-document-qa/releases/download/v1.0.1/A00106608_Final_Report.pdf) | Five-page application and evaluation report |
+| [A00106608_Report_Source.zip](https://github.com/Rishitha123450/project29-document-qa/releases/download/v1.0.1/A00106608_Report_Source.zip) | Editable LaTeX report, original figures, bibliography and build auditor |
 
 Use the named portfolio ZIP for assessment. The files at the repository root preserve the earlier development implementation. GitHub’s automatic source archives omit the model and final portfolio. The release bundles all 55 files under Passage/.
 
@@ -45,4 +45,4 @@ Start with notebook/training.ipynb for the executed run, evidence/Experiments.md
 
 This educational prototype can return a genuine quote that answers the wrong question. Check every result against the passage. Decision confidence is not a calibrated probability of correctness. Use fictional or non-sensitive documents.
 
-Individual project based on the Project 29 proposal and Milestone 02 notebook. [SQuAD 2.0](https://huggingface.co/datasets/rajpurkar/squad_v2) and [DistilBERT](https://huggingface.co/distilbert/distilbert-base-uncased) are credited in the portfolio. ChatGPT/Codex assisted with implementation, training, evaluation, synthetic examples and written materials.
+Individual project based on the Project 29 proposal and Milestone 02 notebook. [SQuAD 2.0](https://huggingface.co/datasets/rajpurkar/squad_v2) and [DistilBERT](https://huggingface.co/distilbert/distilbert-base-uncased) are credited in the portfolio. ChatGPT/Codex assisted with code, training, test design, analysis and drafting, including grammar checks, editing, document formatting and LaTeX typesetting.
