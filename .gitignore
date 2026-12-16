@@ -1,0 +1,8 @@
+bundle/
+bundle.zip
+.venv/
+__pycache__/
+*.pt
+*.safetensors
+evidence/
+*.pdf

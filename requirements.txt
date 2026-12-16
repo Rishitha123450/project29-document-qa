@@ -1,0 +1,6 @@
+Flask>=3.1,<4
+torch>=2.6
+transformers>=4.50,<6
+numpy>=1.26
+PyMuPDF>=1.25
+playwright>=1.50
