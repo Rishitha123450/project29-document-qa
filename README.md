@@ -45,4 +45,4 @@ Start with notebook/training.ipynb for the executed run, evidence/Experiments.md
 
 This educational prototype can return a genuine quote that answers the wrong question. Check every result against the passage. Decision confidence is not a calibrated probability of correctness. Use fictional or non-sensitive documents.
 
-Individual project based on the Project 29 proposal and Milestone 02 notebook. [SQuAD 2.0](https://huggingface.co/datasets/rajpurkar/squad_v2) and [DistilBERT](https://huggingface.co/distilbert/distilbert-base-uncased) are credited in the portfolio. ChatGPT/Codex assisted with code, training, test design, analysis and drafting, including grammar checks, editing, document formatting and LaTeX typesetting.
+Individual project based on the Project 29 proposal and Milestone 02 notebook. [SQuAD 2.0](https://huggingface.co/datasets/rajpurkar/squad_v2) and [DistilBERT](https://huggingface.co/distilbert/distilbert-base-uncased) are credited in the portfolio. ChatGPT/Codex assisted with grammar checks, editing, document formatting and LaTeX typesetting.
