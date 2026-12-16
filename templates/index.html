@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Passage | Document questions</title>
+<style>
+*{box-sizing:border-box}body{background:#eff4f3;color:#102e40;font:17px/1.45 Arial;margin:0}main{max-width:900px;margin:auto;padding:24px}
+header{color:#006958;font:bold 14px Arial;letter-spacing:2px}h1{font: bold 34px Georgia;margin:12px 0 4px}p{margin:5px 0 14px}
+form,section{background:white;padding:20px 24px;border-radius:12px;margin-top:14px;border:1px solid #c9d9d7}
+label,b{font-weight:bold}textarea,input{display:block;width:100%;font:17px/1.4 Arial;color:#102e40;padding:10px;border:1px solid #91acae;border-radius:5px;margin:4px 0 12px}
+button{background:#006958;color:white;padding:11px 24px;border:none;font:bold 16px Arial;border-radius:6px;cursor:pointer}
+section{border-left:6px solid #008673;overflow-wrap:anywhere}strong{display:block;font:bold 24px Georgia;margin:5px 0 10px}mark{background:#ffdf84}small{color:#405e69}aside{color:#962818;background:#fff0df;padding:10px;margin-top:10px}
+</style><main><header>PASSAGE &nbsp; / &nbsp; LOCAL DOCUMENT Q&amp;A</header>
+<h1>Ask about a passage</h1>
+<p>Find a short quote in English text. The model can miss answers or select the wrong words. Check the source.</p>
+<form method="post" autocomplete="off">
+<label for="d">Document</label><textarea id="d" name="document" rows="2" maxlength="12000">{{document}}</textarea>
+<label for="q">Question</label><input id="q" name="question" maxlength="500" value="{{question}}">
+<button>Find answer</button></form>
+{% if error %}<aside role="alert">{{error}}</aside>{% endif %}
+{% if result %}<section><header>MODEL RESPONSE</header><strong>{{result.answer or 'No answer found in this document'}}</strong>
+{% if result.answer %}<p>{{document[:result.start]}}<mark>{{result.answer}}</mark>{{document[result.end:]}}</p>{% endif %}
+{% if result.confidence is not none %}<b>Decision confidence {{'%.3f'|format(result.confidence)}}</b> &nbsp; Margin {{'%.3f'|format(result.margin)}}<br>
+<small>Relative preference between two choices. This score does not measure accuracy.</small>
+{% else %}No valid span. Confidence unavailable.{% endif %}</section>{% endif %}</main></html>
